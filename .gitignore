@@ -1,0 +1,29 @@
+# secrets and credentials
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+.npmrc
+*.pem
+*.key
+*.p12
+credentials*
+auth.json
+
+# dependencies and caches
+node_modules/
+.cache/
+.turbo/
+.parcel-cache/
+coverage/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# generated local deploy payloads (may be large; never commit tokens)
+scripts/deploy-fn.js
+*-deploy-fn.js

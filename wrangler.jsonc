@@ -1,0 +1,17 @@
+{
+  "name": "lianxi-sync",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-02",
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true },
+    "logs": { "enabled": true, "invocation_logs": true }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lianxi-sync",
+      "database_id": "6af22ca1-d437-4181-9a3b-faf169d5042b"
+    }
+  ]
+}
